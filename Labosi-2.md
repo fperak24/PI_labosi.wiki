@@ -112,17 +112,19 @@ Zahtjevi:
 
 
 - Identifikator: FZ-9
-  - Zahtjev: Sustav će dopustiti prag od nula bodova za uvjet potpisa na oba kolokvija.
+  - Zahtjev: Sustav će omogućiti prag od nula bodova za uvjet potpisa na oba kolokvija.
   - Obrazloženje: Usklađivanje s pravilom da kolokviji nisu uvjet za potpis, već samo za ocjenu.
   - Način provjere: Provjera dopušta li sustav potpis studentu koji ima 0 bodova na kolokvijima, a zadovoljava ostale uvjete za potpis.
 
 - Identifikator: FZ-10
+  - Prioritet: 3
   - Zahtjev: Sustav će onemogućiti predlaganje prolazne ocjene studentu koji na bilo kojem kolokviju ostvari manje od jedanaest (11) bodova.
   - Obrazloženje: Primjena pravila o minimalnih 11 bodova kao uvjeta za ocjenu (prema Tablici 1).
   - Način provjere: Unos 10 bodova na kolokviju mora blokirati generiranje prolazne ocjene.
 
 - Identifikator: FZ-11
-  - Zahtjev: Sustav će generirati poseban izvještaj s detaljnim bodovima po svim elementima isključivo za studente koji su ostvarili pravo na potpis.
+  - Prioritet: 3
+  - Zahtjev: Sustav će omogućiti generiranje posebnog izvještaja s detaljnim bodovima po svim elementima isključivo za studente koji su ostvarili pravo na potpis.
   - Obrazloženje: Priprema podataka za nastavnike za potrebe usmenog ispita i upisa ocjena.
   - Način provjere: Provjera sadrži li generirana lista samo studente sa statusom "Potpis ostvaren".
 
